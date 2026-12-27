@@ -1,4 +1,4 @@
-name = "Blood with markup"
+name = "Bloodx"
 grammar = "bloodx"
 path_suffixes = ["bloodx"]
 line_comments = ["// ", "/// "]

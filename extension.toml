@@ -1,7 +1,7 @@
 id = "bloodx"
-name = "Blood and .bloodx"
-description = "Blood, and Blood with JSX-like markup for VeinJs"
-version = "0.1.0"
+name = "Bloodx"
+description = "Blood with JSX-like markup, for web apps built with VeinJs"
+version = "0.2.0"
 schema_version = 1
 authors = ["Tsiresy Milà"]
 repository = "https://github.com/tsiresymila1/zed-bloodx"
@@ -11,6 +11,6 @@ repository = "https://github.com/tsiresymila1/zed-bloodx"
 rev = "903bad05b8578ef51f829f64f14db83d3eba55b0"
 path = "grammar"
 
-[grammars.blood]
-repository = "https://github.com/anomalyco/tree-sitter-blood"
-rev = "53868306130cb4039580b2d12bf9d57684f93ab8"
+[language_servers.vein-lsp]
+name = "Vein"
+languages = ["Bloodx"]
