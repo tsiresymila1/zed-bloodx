@@ -5,9 +5,10 @@
 - Highlighting, indentation, matching brackets and an outline
 - Errors from `vein check`, under the code you wrote, when you open or save a file
 - Completion for your components and their props, HTML, `action.`, `to.` links and hooks
-- Hover and go to definition on components and actions
+- Hover: the signature and the documentation of a function, a component or a type, and where a local name's value comes from
+- Go to definition and find all references
 
-For plain `.blood` files, use Blood's own extension.
+In a VeinJs app this works in plain `.blood` files too. Their highlighting comes from Blood's own extension.
 
 It isn't in Zed's list yet. Until then:
 
