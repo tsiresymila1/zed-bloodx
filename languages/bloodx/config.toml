@@ -1,0 +1,15 @@
+name = "Blood with markup"
+grammar = "bloodx"
+path_suffixes = ["bloodx"]
+line_comments = ["// ", "/// "]
+block_comment = { start = "{/* ", prefix = "", end = " */}", tab_size = 0 }
+tab_size = 4
+word_characters = ["-"]
+
+brackets = [
+  { start = "(", end = ")", close = true, newline = true },
+  { start = "[", end = "]", close = true, newline = true },
+  { start = "{", end = "}", close = true, newline = true },
+  { start = "\"", end = "\"", close = true, newline = false, not_in = ["string"] },
+  { start = ">", end = "</", close = false, newline = true },
+]

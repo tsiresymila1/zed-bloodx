@@ -1,0 +1,159 @@
+==================
+Markup, comparisons and type arguments
+==================
+
+"use client"
+namespace app
+
+pub fn page(n: i64) -> html.Html {
+    let small = n < 3 && n<4
+    <ul class="a" {...more}>{for t in ts { <Row key={t.id} on={() => set(n + 1)} /> }}</ul>
+}
+
+fn b(xs: Vec<str>) -> html.Html { if ok { <br> } else { <>Hi, {f<u8>(1)} <!-- c --> {/* d */}</> } }
+
+---
+
+(source_file
+  (directive)
+  (namespace_item
+    (identifier))
+  (fn_item
+    (visibility)
+    name: (identifier)
+    parameters: (parameters
+      (parameter
+        name: (identifier)
+        type: (scalar_type)))
+    return: (type_path
+      (type_segment
+        (identifier))
+      (type_segment
+        (identifier)))
+    body: (block
+      (statement
+        (let_statement
+          pattern: (primary
+            (path
+              (path_segment
+                name: (identifier))))
+          value: (binary_expr
+            left: (binary_expr
+              left: (primary
+                (path
+                  (path_segment
+                    name: (identifier))))
+              right: (primary
+                (number)))
+            right: (binary_expr
+              left: (primary
+                (path
+                  (path_segment
+                    name: (identifier))))
+              right: (primary
+                (number))))))
+      (statement
+        (primary
+          (element
+            name: (tag_name)
+            (attribute_pair
+              name: (attribute_name)
+              value: (attribute_string))
+            (spread_attribute
+              (primary
+                (path
+                  (path_segment
+                    name: (identifier)))))
+            (markup_value
+              (statement
+                (for_expr
+                  pattern: (primary
+                    (path
+                      (path_segment
+                        name: (identifier))))
+                  iterable: (primary
+                    (path
+                      (path_segment
+                        name: (identifier))))
+                  body: (block
+                    (statement
+                      (primary
+                        (element
+                          name: (tag_name)
+                          (attribute_pair
+                            name: (attribute_name)
+                            value: (attribute_value
+                              (markup_value
+                                (statement
+                                  (primary
+                                    (path
+                                      (path_segment
+                                        name: (identifier))
+                                      (path_segment
+                                        name: (identifier))))))))
+                          (attribute_pair
+                            name: (attribute_name)
+                            value: (attribute_value
+                              (arrow_function
+                                (arrow_parameters)
+                                (call_expr
+                                  function: (primary
+                                    (path
+                                      (path_segment
+                                        name: (identifier))))
+                                  (argument
+                                    value: (binary_expr
+                                      left: (primary
+                                        (path
+                                          (path_segment
+                                            name: (identifier))))
+                                      right: (primary
+                                        (number)))))))))))))))
+            (closing_tag
+              name: (tag_name)))))))
+  (fn_item
+    name: (identifier)
+    parameters: (parameters
+      (parameter
+        name: (identifier)
+        type: (type_path
+          (type_segment
+            (identifier)
+            (type_arguments
+              (scalar_type))))))
+    return: (type_path
+      (type_segment
+        (identifier))
+      (type_segment
+        (identifier)))
+    body: (block
+      (statement
+        (if_expr
+          condition: (primary
+            (path
+              (path_segment
+                name: (identifier))))
+          then: (block
+            (statement
+              (primary
+                (element
+                  name: (tag_name)))))
+          else: (block
+            (statement
+              (primary
+                (element
+                  (text)
+                  (markup_value
+                    (statement
+                      (generic_call_expr
+                        function: (primary
+                          (path
+                            (path_segment
+                              name: (identifier))))
+                        (type_arguments
+                          (scalar_type))
+                        (argument
+                          value: (primary
+                            (number))))))
+                  (html_comment)
+                  (markup_comment))))))))))

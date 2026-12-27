@@ -1,0 +1,1 @@
+{ "grammars": [{ "name": "bloodx", "scope": "source.bloodx", "path": ".", "file-types": ["bloodx"], "highlights": "../languages/bloodx/highlights.scm" }], "metadata": { "version": "0.1.0", "license": "MIT", "description": "Blood with JSX-like markup", "links": { "repository": "https://github.com/tsiresymila1/zed-bloodx" } } }
