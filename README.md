@@ -4,7 +4,8 @@
 
 - Highlighting, indentation, matching brackets and an outline
 - Errors from `vein check`, under the code you wrote, when you open or save a file
-- Completion for your components and their props, HTML, `action.`, `to.` links and hooks
+- Completion for your components and their props, HTML, `action.`, `to.` links and hooks, the names in scope, and after a dot the methods and fields of the value
+- Formatting: indentation, spaces and empty lines
 - Hover: the signature and the documentation of a function, a component or a type, and where a local name's value comes from
 - Go to definition and find all references
 
